@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>외대 한끼 | HUFS MEAL PICK</title>
+<style>
+:root{--navy:#002D56;--green:#008294;--mint:#e4f2ee;--cream:#f5f1e8;--beige:#e9dfcf;--gold:#8d704f;--ink:#183047;--muted:#71808b;--line:#e5eae7;--white:#fff;--shadow:0 14px 40px rgba(0,45,86,.09)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:Pretendard,-apple-system,BlinkMacSystemFont,"Noto Sans KR",sans-serif;line-height:1.55}button,select{font:inherit}button,a{cursor:pointer}a{text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{height:76px;position:sticky;top:0;z-index:5;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.nav{height:100%;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;gap:11px;align-items:center;color:var(--navy)}.logo{width:47px;height:47px;border-radius:15px;background:var(--cream);display:grid;place-items:center;font-size:27px}.brand b{font-size:20px;letter-spacing:-.7px}.brand small{display:block;font-size:10px;letter-spacing:1.5px;color:var(--muted)}.navlinks{display:flex;gap:27px}.navlinks a{font-size:14px;color:#526474;font-weight:700}.navlinks a:hover{color:var(--green)}.navbtn,.primary{border:0;background:var(--navy);color:white;padding:12px 20px;border-radius:999px;font-weight:800}
+.hero{background:linear-gradient(115deg,#f6f2e9,#eaf4f1);padding:67px 0 58px}.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:30px}.eyebrow{color:var(--green);font-size:11px;letter-spacing:2px;font-weight:900}.hero h1{font-size:clamp(39px,5.5vw,64px);line-height:1.14;letter-spacing:-3px;color:var(--navy);margin:13px 0}.hero p{font-size:17px;color:#63727b;max-width:520px}.actions{display:flex;gap:11px;margin-top:25px}.secondary{border:1px solid #d5dfdc;background:#fff;color:var(--navy);padding:11px 19px;border-radius:999px;font-weight:800}.mascot{height:270px;display:grid;place-items:center;position:relative}.halo{position:absolute;width:245px;height:245px;border-radius:50%;background:#dfede8}.ricebowl{position:relative;width:205px;height:145px;border:7px solid var(--navy);border-radius:18px 18px 90px 90px;background:white;display:grid;place-items:center;transform:rotate(-4deg);box-shadow:0 15px 0 #002d5610}.ricebowl:before{content:"";position:absolute;top:-23px;width:196px;height:42px;border:7px solid var(--navy);border-radius:50%;background:#fff}.ricebowl span{font-size:76px;z-index:1}.float{position:absolute;font-size:30px;color:var(--gold)}.f1{top:20px;right:28px}.f2{bottom:22px;left:30px}.mascot-note{position:absolute;bottom:0;right:0;background:white;border:1px solid var(--line);padding:9px 13px;border-radius:12px;color:var(--navy);font-size:12px;font-weight:800;box-shadow:var(--shadow)}
+section{padding:60px 0}.head{display:flex;align-items:end;justify-content:space-between;gap:15px;margin-bottom:24px}.head h2{font-size:29px;letter-spacing:-1.2px;color:var(--navy);margin:5px 0}.head p{font-size:14px;color:var(--muted);margin:0}.filters{background:var(--cream);border:1px solid #e8e0d3;border-radius:22px;padding:22px;display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.field label{display:block;font-size:12px;font-weight:850;color:#52616b;margin-bottom:7px}.field select{width:100%;height:45px;border:1px solid #dce4df;border-radius:11px;background:white;padding:0 10px;color:var(--ink)}.filter-actions{grid-column:1/-1;display:flex;justify-content:flex-end;gap:9px}.ghost{border:1px solid #cbd8d2;background:transparent;color:var(--navy);padding:10px 17px;border-radius:999px;font-weight:800}
+.results{padding-top:40px}.tools{display:flex;align-items:center;gap:10px}.tools select{padding:9px 13px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--navy);font-weight:750}.count{font-size:13px;color:var(--muted)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{border:1px solid var(--line);border-radius:19px;overflow:hidden;background:white;transition:.2s}.card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}.food{height:140px;background:linear-gradient(135deg,#f5f1e8,#e4f2ee);display:grid;place-items:center;font-size:62px;position:relative}.food em{position:absolute;top:12px;left:12px;background:white;color:var(--green);font-style:normal;font-size:11px;font-weight:850;padding:5px 9px;border-radius:20px}.body{padding:16px}.cardtop{display:flex;justify-content:space-between;gap:8px;align-items:start}.card h3{font-size:18px;color:var(--navy);margin:0}.walk{background:var(--mint);color:var(--green);font-size:11px;font-weight:850;padding:5px 8px;border-radius:20px;white-space:nowrap}.menu{font-size:13px;color:#697780;margin:8px 0 12px}.tags{display:flex;gap:6px;flex-wrap:wrap}.tag{font-size:10px;background:#f4f6f5;color:#5e6c73;padding:5px 8px;border-radius:7px}.price{font-size:16px;color:var(--navy);font-weight:900;margin-top:13px}.price small{font-size:10px;color:var(--muted);font-weight:500}.empty{grid-column:1/-1;text-align:center;background:#f8faf9;padding:44px;border:1px dashed #cad8d2;border-radius:18px;color:var(--muted)}
+.plate{margin-top:18px;padding:17px 19px;background:#fbfdfc;border:1px solid #dce9e4;border-radius:17px}.plate b{color:var(--navy)}.plate p{font-size:13px;color:var(--muted);margin:5px 0 0}
+.ai-section{background:#f7faf8}.ai{background:var(--navy);border-radius:24px;padding:27px;color:white;display:flex;align-items:center;justify-content:space-between;gap:20px}.ai .eyebrow{color:#a9ded4}.ai h2{margin:7px 0;font-size:24px}.ai p{font-size:13px;color:#d3e0e8;margin:0;max-width:680px}.ai button{border:0;border-radius:999px;background:white;color:var(--navy);font-weight:850;padding:13px 18px;white-space:nowrap}.aiout{display:none;background:white;border:1px solid var(--line);padding:18px;border-radius:15px;margin-top:13px;color:var(--ink)}.aiout strong{color:var(--navy)}.about{max-width:760px;color:var(--muted)}footer{background:#f5f4ef;padding:29px 0;color:#6b777d;font-size:12px}footer b{color:var(--navy)}
+@media(max-width:800px){.hero-grid{grid-template-columns:1fr}.mascot{height:220px}.filters{grid-template-columns:repeat(2,1fr)}.cards{grid-template-columns:repeat(2,1fr)}.navlinks{gap:12px}.navlinks a{font-size:12px}.navbtn{display:none}}
+@media(max-width:540px){.wrap{width:calc(100% - 28px)}header{height:66px}.navlinks a:not(:first-child){display:none}.hero{padding:45px 0 35px}.hero p{font-size:15px}.mascot{height:190px}.halo{width:180px;height:180px}.ricebowl{transform:scale(.8) rotate(-4deg)}section{padding:42px 0}.head{align-items:start;flex-direction:column}.filters{padding:15px;gap:11px}.cards{grid-template-columns:1fr}.ai{align-items:start;flex-direction:column}.ai button{white-space:normal}.food{height:130px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#"><div class="logo">🍚</div><div><b>외대 한끼</b><small>HUFS MEAL PICK</small></div></a>
+<nav class="navlinks"><a href="#search">식당 찾기</a><a href="#ai">AI 추천</a><a href="#about">서비스 소개</a></nav><a class="navbtn" href="#search">내 조건으로 찾기 →</a>
+</div></header>
+<main>
+<div class="hero"><div class="wrap hero-grid">
+<div><div class="eyebrow">HUFS STUDENT FOOD GUIDE</div><h1>오늘 뭐 먹지?<br>외대 앞 한 끼, 똑똑하게.</h1><p>예산부터 음식 종류, 혼밥 여부와 도보 거리까지. 지금 내 상황에 맞는 식당을 간편하게 찾아보세요.</p><div class="actions"><a class="primary" href="#search">식당 찾기 시작 →</a><a class="secondary" href="#about">서비스 소개</a></div></div>
+<div class="mascot"><div class="halo"></div><span class="float f1">✦</span><span class="float f2">✧</span><div class="ricebowl"><span>🍚</span></div><div class="mascot-note">오늘도 든든한 한 끼 · HUFS</div></div>
+</div></div>
+<section id="search"><div class="wrap">
+<div class="head"><div><div class="eyebrow">FIND YOUR MEAL</div><h2>내 조건에 맞는 식당 찾기</h2><p>원하는 조건을 선택하면 직접 조사한 식당 정보에서 찾아드려요.</p></div></div>
+<div class="filters">
+<div class="field"><label for="budget">예산</label><select id="budget"><option value="6000">6,000원 이하</option><option value="8000" selected>8,000원 이하</option><option value="10000">10,000원 이하</option><option value="12000">12,000원 이하</option><option value="15000">15,000원 이하</option><option value="999999">예산 제한 없음</option></select></div>
+<div class="field"><label for="category">음식 종류</label><select id="category"><option value="all">전체</option><option>한식</option><option>일식</option><option>중식</option><option>양식</option><option>분식</option><option>기타</option></select></div>
+<div class="field"><label for="dining">식사 유형</label><select id="dining"><option value="all">전체</option><option value="solo">혼밥 가능</option><option value="group">친구와 함께</option><option value="takeout">혼밥·포장</option></select></div>
+<div class="field"><label for="walk">도보 거리</label><select id="walk"><option value="20">20분 이내</option><option value="5">5분 이내</option><option value="10">10분 이내</option><option value="15">15분 이내</option></select></div>
+<div class="filter-actions"><button class="ghost" id="reset">조건 초기화</button><button class="primary" id="searchBtn">식당 검색하기</button></div>
+</div>
+<div class="results"><div class="head"><div><div class="eyebrow">MEAL BOARD</div><h2>오늘의 식당 후보</h2><p id="summary">등록된 식당 10곳을 조건에 맞게 비교해 보세요.</p></div><div class="tools"><span class="count" id="count"></span><select id="sort"><option value="price">가격순</option><option value="walk">거리순</option></select></div></div><div class="cards" id="cards"></div><div class="plate" id="plate" hidden><b>🍣 수량에 따라 예산 내 선택 가능</b><p id="plateText"></p></div></div>
+</div></section>
+<section class="ai-section" id="ai"><div class="wrap"><div class="ai"><div><div class="eyebrow">HUFS AI PICK</div><h2>내 조건에 맞는 한 끼를 골라볼까요?</h2><p>선택한 조건과 직접 조사한 식당 정보를 Gemini가 분석해, 예산에 맞는 한 끼와 추천 이유를 알려드려요.</p></div><button id="recommend">선택 조건으로 추천받기 ✦</button></div><div class="aiout" id="aiout" aria-live="polite"></div></div></section>
+<section id="about"><div class="wrap"><div class="eyebrow">ABOUT HUFS MEAL PICK</div><h2 style="color:var(--navy);font-size:28px;margin:8px 0">외대생의 점심 고민을 조금 더 가볍게.</h2><p class="about">외대 한끼는 한국외국어대학교 서울캠퍼스 주변 식당 정보를 바탕으로 예산, 음식 종류, 식사 유형, 도보 거리를 고려해 한 끼 선택을 돕는 프로젝트입니다.</p><p class="about" style="font-size:12px">현재 직접 조사한 식당 10곳 기준입니다. 가격 유형(대표 메뉴 가격·평균 가격·가격 범위·접시당 가격)을 구분하며, 실제 가격과 영업 여부는 방문 전 확인해 주세요.</p></div></section>
+</main><footer><div class="wrap"><b>외대 한끼 · HUFS MEAL PICK</b><br>오늘 한 끼, 더 똑똑하고 합리적으로.<br><br>학생 프로젝트 · 등록된 식당 정보 기준 · 실제 메뉴와 가격은 방문 전 확인해 주세요.</div></footer>
+<script>
+const data=[
+{name:"파앤피하우스",walk:6,cat:"양식",price:9800,priceText:"9,800원",type:"대표 메뉴 가격",menu:"파스타",solo:false,group:true,emoji:"🍝"},
+{name:"동경규동",walk:4,cat:"일식",price:9400,priceText:"9,400원",type:"대표 메뉴 가격",menu:"규동",solo:true,group:true,emoji:"🍛"},
+{name:"오공김밥",walk:6,cat:"분식",price:9000,priceText:"9,000원",type:"대표 메뉴 가격",menu:"세트 메뉴",solo:true,group:true,emoji:"🍙"},
+{name:"39돈까스",walk:5,cat:"분식",price:8500,priceText:"8,500원",type:"대표 가격",menu:"대표 메뉴명 미확인",solo:true,group:true,emoji:"🍱"},
+{name:"주먹밥이소",walk:8,min:5000,max:6000,priceText:"5,000~6,000원",type:"평균 가격 범위",menu:"주먹밥",solo:true,group:null,takeout:true,emoji:"🍘"},
+{name:"밀플랜비",walk:5,min:7000,max:8000,priceText:"7,000~8,000원",type:"평균 가격 범위",menu:"치킨 감자 부리또",solo:true,group:true,emoji:"🌯"},
+{name:"향미중식당",walk:19,min:10000,max:10000,priceText:"평균 10,000원",type:"평균 가격",menu:"대표 메뉴명 미확인",solo:false,group:true,emoji:"🥢"},
+{name:"서브웨이",walk:5,min:6000,max:7000,priceText:"6,000~7,000원",type:"평균 가격 범위",menu:"에그마요",solo:true,group:null,emoji:"🥪"},
+{name:"마루기",walk:5,price:12000,priceText:"12,000원",type:"대표 메뉴 가격",menu:"대표 메뉴명 미확인",solo:true,group:true,emoji:"🍣"},
+{name:"스시마츠리",walk:7,plate:1900,priceText:"접시당 1,900원",type:"접시당 가격",menu:"접시당 1,900원",solo:true,group:null,emoji:"🍣"}
+];
+const $=id=>document.getElementById(id);
+function render(){
+ const budget=+$("budget").value,cat=$("category").value,dining=$("dining").value,walk=+$("walk").value,sort=$("sort").value;
+ let rows=data.filter(r=>!r.plate&&(r.price??r.max)<=budget&&r.walk<=walk&&(cat==="all"||r.cat===cat));
+ if(dining==="solo")rows=rows.filter(r=>r.solo);
+ if(dining==="group")rows=rows.filter(r=>r.group===true);
+ if(dining==="takeout")rows=rows.filter(r=>r.takeout===true);
+ rows.sort((a,b)=>sort==="walk"?a.walk-b.walk:(a.price??a.max)-(b.price??b.max));
+ $("count").textContent=rows.length+"곳";
+ $("summary").textContent=`선택 조건에 맞는 식당 ${rows.length}곳 · 직접 조사한 등록 정보 기준`;
+ $("cards").innerHTML=rows.length?rows.map(r=>`<article class="card"><div class="food"><em>${r.cat}</em>${r.emoji}</div><div class="body"><div class="cardtop"><h3>${r.name}</h3><span class="walk">도보 ${r.walk}분</span></div><div class="menu">${r.menu}</div><div class="tags"><span class="tag">${r.solo?"혼밥 가능":"혼밥 비추천"}</span><span class="tag">${r.group===true?"친구와 식사 가능":r.takeout?"포장 가능":"동행 정보 미확인"}</span></div><div class="price">${r.priceText} <small>· ${r.type}</small></div></div></article>`).join(""):`<div class="empty">조건에 맞는 식당이 없어요.<br>예산이나 도보 거리를 넓혀 다시 검색해 보세요.</div>`;
+ const sushi=data.find(r=>r.plate),plates=Math.floor(budget/sushi.plate),plateAllowed=plates>0&&sushi.walk<=walk&&(cat==="all"||cat==="일식")&&(dining==="all"||dining==="solo");
+ $("plate").hidden=!plateAllowed;
+ if(plateAllowed)$("plateText").textContent=`스시마츠리: 접시당 1,900원 기준 최대 ${plates}접시, 합계 ${(plates*1900).toLocaleString()}원, 예산 잔액 ${(budget-plates*1900).toLocaleString()}원. 접시 수가 충분한 식사량인지는 확인되지 않았습니다.`;
+}
+$("searchBtn").onclick=render;$("sort").onchange=render;["budget","category","dining","walk"].forEach(id=>$(id).onchange=render);
+$("reset").onclick=()=>{$("budget").value="8000";$("category").value="all";$("dining").value="all";$("walk").value="20";$("sort").value="price";render()};
+$("recommend").onclick=async()=>{
+ const out=$("aiout"),btn=$("recommend");
+ out.style.display="block";
+ const filters={budget:$("budget").value,category:$("category").value,dining:$("dining").value,walk:$("walk").value,sort:$("sort").value};
+ btn.disabled=true;btn.textContent="Gemini가 메뉴를 고르는 중…";
+ out.innerHTML="<strong>✨ 조건에 맞는 식당을 살펴보고 있어요.</strong><br>잠시만 기다려 주세요!";
+ try{
+   const response=await fetch("/.netlify/functions/recommend",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(filters)});
+   const result=await response.json();
+   if(!response.ok)throw new Error(result.error||"추천 요청에 실패했어요.");
+   out.innerHTML="<strong>✨ Gemini 맞춤 추천</strong><br><div style='white-space:pre-wrap;margin-top:9px;line-height:1.8'></div>";
+   out.querySelector("div").textContent=result.recommendation;
+ }catch(error){
+   out.innerHTML="<strong>추천을 불러오지 못했어요.</strong><br><span></span><br><small>잠시 후 다시 시도하거나, 식당 검색 기능을 이용해 주세요.</small>";
+   out.querySelector("span").textContent=error.message;
+ }finally{
+   btn.disabled=false;btn.textContent="선택 조건으로 추천받기 ✦";
+ }
+};
+render();
+</script></body></html>
